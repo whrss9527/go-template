@@ -469,7 +469,7 @@ message HttpBody {
 欢迎提交PR，或者提出issue
 
 ## 许可证
-MIT License
+[MITNC-1.1](LICENSE)
 
 ## 作者
 Gmail:  [whrss9527@gamil.com](mailto:whrss9527@gmail.com)
