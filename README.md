@@ -460,7 +460,7 @@ The system's support for Object-Relational Mapping (ORM) is relatively weak, and
 Pull requests and/or issues are welcome.
 
 ## License
-MIT License
+[MITNC-1.1](LICENSE)
 
 ## Author
 Gmail:  [whrss9527@gamil.com](mailto:whrss9527@gmail.com)
